@@ -10,7 +10,7 @@ Find the Content Useful? [You can always buy me a coffee](https://www.buymeacoff
 
 ## You can see all projects in action here
 
-[Projects](https://www.vanillajavascriptprojects.com/)
+[Projects](https://vanillajavascriptprojects.netlify.app/)
 
 1. Color Flipper
 2. Counter
